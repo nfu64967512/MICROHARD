@@ -1,0 +1,2 @@
+﻿iso_time,elapsed_s,side,ip,rssi_dbm,snr_db,noise_dbm,rating,tx_power,frequency,bandwidth,op_mode,network_id,tx_mod,rx_mod,mac,rx_bytes,tx_bytes,throughput_mbps,packet_loss,temperature_c,voltage_v,ok,error
+2026-06-22T20:02:29,5.0,地面端,192.167.30.44,-9.0,81.0,-101.0,良好,30 dBm,2328 MHz,8 MHz,Master,AESIL,BPSK FEC 1/2(Off),BPSK FEC 1/2(Off),00:0F:92:FD:A3:A8,233.323KB,936.474KB,,,,,1,

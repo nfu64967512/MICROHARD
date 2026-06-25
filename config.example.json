@@ -1,0 +1,49 @@
+{
+  "_說明": "複製此檔為 config.json 並填入實際帳密。config.json 不應提交到版本庫(可加進 .gitignore)。也可改用環境變數 MICROHARD_USER / MICROHARD_PASS 覆寫。",
+  "username": "admin",
+  "password": "在此填入密碼",
+  "scheme": "https",
+  "poll_interval": 1.0,
+
+  "_devices_說明": "要監控幾台就列幾台 (N 台)。側欄卡片/折線圖/連線欄位/地圖節點會依此自動生成。第一台視為中心(master)。",
+  "devices": {
+    "地面端": "192.167.30.44",
+    "天空端": "192.167.30.69",
+    "天空端2": "192.167.30.70"
+  },
+
+  "_map_說明": "網路地圖。tiles: google_satellite / google_hybrid / esri_satellite / osm。nodes 的 key 須對應 devices 名稱; 第一台為中心, 其餘各畫一條鏈路連到它 (星狀)。",
+  "map": {
+    "tiles": "google_satellite",
+    "default_center": [23.70583, 120.43012],
+    "default_zoom": 15,
+    "nodes": {
+      "地面端": {
+        "role": "master",
+        "range_km": 5.0,
+        "lat": 23.70583,
+        "lon": 120.43012,
+        "_gps_說明": "地面端用電腦定位; win_location 需 pip install winsdk + 開啟 Windows 位置權限。無 GPS 硬體時退回固定 lat/lon。",
+        "gps": { "type": "win_location" }
+      },
+      "天空端": {
+        "role": "remote",
+        "range_km": 3.0,
+        "lat": null,
+        "lon": null,
+        "_gps_座標來源四選一": "把要用的放到 gps:",
+        "_gps_demo": { "type": "demo", "radius_km": 1.5, "period_s": 90 },
+        "_gps_nmea_串口": { "type": "nmea", "port": "COM5", "baud": 9600 },
+        "_gps_udp_json": { "type": "udp_json", "host": "0.0.0.0", "port": 14650 },
+        "_gps_win_電腦定位": { "type": "win_location" },
+        "gps": { "type": "demo", "radius_km": 1.5, "period_s": 90 }
+      },
+      "天空端2": {
+        "role": "remote",
+        "range_km": 3.0,
+        "en": "Sky 2",
+        "gps": { "type": "demo", "radius_km": 2.0, "period_s": 120 }
+      }
+    }
+  }
+}

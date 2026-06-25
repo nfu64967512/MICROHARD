@@ -1,0 +1,1 @@
+﻿iso_time,elapsed_s,side,ip,rssi_dbm,snr_db,noise_dbm,rating,tx_power,frequency,bandwidth,op_mode,network_id,tx_mod,rx_mod,mac,rx_bytes,tx_bytes,throughput_mbps,packet_loss,temperature_c,voltage_v,ok,error

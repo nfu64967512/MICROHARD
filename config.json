@@ -1,0 +1,31 @@
+{
+  "username": "admin",
+  "password": "nfuaesil",
+  "scheme": "https",
+  "poll_interval": 1.0,
+  "devices": {
+    "地面端": "192.167.30.44",
+    "天空端": "192.167.30.69",
+    "天空端2": "192.167.30.70"
+  },
+  "map": {
+    "nodes": {
+      "地面端": {
+        "gps": {
+          "type": "win_location"
+        }
+      },
+      "天空端2": {
+        "role": "remote",
+        "range_km": 3.0,
+        "en": "Sky 2",
+        "gps": {
+          "type": "demo",
+          "radius_km": 2.0,
+          "period_s": 120
+        }
+      }
+    }
+  },
+  "theme": "light"
+}

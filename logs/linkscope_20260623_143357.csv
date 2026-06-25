@@ -1,0 +1,7 @@
+﻿iso_time,elapsed_s,side,ip,rssi_dbm,snr_db,noise_dbm,rating,tx_power,frequency,bandwidth,op_mode,network_id,tx_mod,rx_mod,mac,rx_bytes,tx_bytes,throughput_mbps,packet_loss,temperature_c,voltage_v,ok,error
+2026-06-23T14:34:02,5.1,天空端,192.167.30.69,-46.0,54.0,-101.0,良好,30 dBm,2328 MHz,8 MHz,Slave,AESIL,16-QAM FEC 1/2(On),16-QAM FEC 1/2(Off),00:0F:92:FD:57:37,2.814MB,33.036MB,,,,,1,
+2026-06-23T14:34:04,6.9,天空端,192.167.30.69,-47.0,53.0,-101.0,良好,30 dBm,2328 MHz,8 MHz,Slave,AESIL,QPSK FEC 3/4(On),QPSK FEC 3/4(On),00:0F:92:FD:57:37,2.815MB,33.053MB,0.09,,,,1,
+2026-06-23T14:34:04,7.0,天空端2,192.167.30.119,-45.0,54.0,-101.0,良好,30 dBm,2328 MHz,8 MHz,Slave,AESIL,64-QAM FEC 3/4(Off),16-QAM FEC 1/2(On),00:0F:92:FD:57:37,142.516MB,6.064GB,,,,,1,
+2026-06-23T14:34:05,8.2,地面端,192.167.30.44,-42.0,56.0,-101.0,良好,30 dBm,2328 MHz,8 MHz,Master,AESIL,QPSK FEC 3/4(On),QPSK FEC 3/4(On),00:0F:92:FD:A3:9B,5.982GB,206.650MB,,,,,1,
+2026-06-23T14:34:06,8.7,天空端,192.167.30.69,-47.0,53.0,-101.0,良好,30 dBm,2328 MHz,8 MHz,Slave,AESIL,QPSK FEC 3/4(On),QPSK FEC 3/4(On),00:0F:92:FD:57:37,2.816MB,33.067MB,0.07,,,,1,
+2026-06-23T14:34:06,9.3,天空端2,192.167.30.119,-49.0,51.0,-101.0,良好,30 dBm,2328 MHz,8 MHz,Slave,AESIL,64-QAM FEC 5/6(Off),16-QAM FEC 1/2(On),00:0F:92:FD:57:37,142.600MB,6.068GB,15.11,,,,1,

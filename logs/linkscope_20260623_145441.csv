@@ -1,0 +1,7 @@
+﻿iso_time,elapsed_s,side,ip,rssi_dbm,snr_db,noise_dbm,rating,tx_power,frequency,bandwidth,op_mode,network_id,tx_mod,rx_mod,mac,rx_bytes,tx_bytes,throughput_mbps,packet_loss,temperature_c,voltage_v,ok,error
+2026-06-23T14:54:41,0.0,地面端,192.167.30.44,-55.9,27.7,-100.4,良好,30 dBm,2330 MHz,8 MHz,Master,AESIL,QPSK FEC 1/2,QPSK FEC 1/2,00:0F:92:DE:M0:04,,,27.7,0.3,60.8,4.84,1,
+2026-06-23T14:54:41,0.0,天空端,192.167.30.69,-87.8,27.4,-100.9,壞,30 dBm,2330 MHz,8 MHz,Slave,AESIL,QPSK FEC 1/2,QPSK FEC 1/2,00:0F:92:DE:M0:09,,,48.0,1.8,60.7,4.82,1,
+2026-06-23T14:54:41,0.0,天空端2,192.167.30.70,-86.3,27.5,-100.6,壞,30 dBm,2330 MHz,8 MHz,Slave,AESIL,QPSK FEC 1/2,QPSK FEC 1/2,00:0F:92:DE:M0:00,,,32.6,1.9,60.2,4.89,1,
+2026-06-23T14:54:42,1.0,天空端2,192.167.30.70,-86.1,28.3,-101.4,壞,30 dBm,2330 MHz,8 MHz,Slave,AESIL,QPSK FEC 1/2,QPSK FEC 1/2,00:0F:92:DE:M0:00,,,29.1,0.5,60.3,4.94,1,
+2026-06-23T14:54:42,1.0,天空端,192.167.30.69,-87.7,28.6,-101.2,壞,30 dBm,2330 MHz,8 MHz,Slave,AESIL,QPSK FEC 1/2,QPSK FEC 1/2,00:0F:92:DE:M0:09,,,44.8,1.7,61.2,4.96,1,
+2026-06-23T14:54:42,1.0,地面端,192.167.30.44,-56.3,28.8,-101.7,良好,30 dBm,2330 MHz,8 MHz,Master,AESIL,QPSK FEC 1/2,QPSK FEC 1/2,00:0F:92:DE:M0:04,,,50.7,1.7,61.5,5.17,1,
